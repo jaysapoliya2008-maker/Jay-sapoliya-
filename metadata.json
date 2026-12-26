@@ -1,0 +1,6 @@
+{
+  "name": "SpendWise",
+  "description": "Personal finance web app that answers how much you can safely spend today with carry-over budgets, forecasts, subscriptions, and CSV tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
